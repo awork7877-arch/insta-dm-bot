@@ -9,10 +9,9 @@ IG_ID = os.getenv("INSTAGRAM_ACCOUNT_ID", "")  # optional: Instagram account ID 
 SEND_PATH = f"{IG_ID}/messages" if IG_ID else "me/messages"
 ENABLE_REFRESH = os.getenv("IG_ENABLE_REFRESH", "0") == "1"  # never-expire token ho to 0 rehne do
 
-APP_SECRET   = os.environ["bb89a37154c25e5de1f6e0ed5d3da663"]
-VERIFY_TOKEN = os.environ["dmlink2026xyz"]
-START_TOKEN  = os.environ["EAAXxQZBZAtKrQBS8aH6ZBb1tmDjHUj4dtvj5OS4XyOZBwCYAP6Qc5uWKDIGagYJJHUg2ZCyNZBvzyqz7hOOjD8hPM237SMB2FMEI8iJIZBZA6TgLZBTngZBkFaYhXj2XUPH6mah5UprV8MWoLFwwHmhEsyZA3ZB1jSHoq2FqrP0M2gtgEfoKS3UTuw2lZCkQlxoqM3qoXzmf7S9AU27I8oK3NnZCIZAPHefLHinr0PZBfDHbYjvYLgq9ZBfkWdjsZBqgZDZD
-]   # aapka never-expire token (sirf Render ke Environment Variables mein)
+APP_SECRET   = os.environ["INSTAGRAM_APP_SECRET"]
+VERIFY_TOKEN = os.environ["INSTAGRAM_VERIFY_TOKEN"]
+START_TOKEN  = os.environ["INSTAGRAM_ACCESS_TOKEN"]   # aapka never-expire token (sirf Render ke Environment Variables mein)
 
 # Comment mein ye keyword aaye to DM mein ye message jaye
 KEYWORD_REPLIES = {
