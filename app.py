@@ -15,13 +15,13 @@ START_TOKEN  = os.environ["INSTAGRAM_ACCESS_TOKEN"]   # aapka never-expire token
 
 # Comment mein ye keyword aaye to DM mein ye message jaye
 KEYWORD_REPLIES = {
-    "link":  "Namaste! Ye raha mera blog link: https://yourblog.com",
-    "price": "Details yahan dekho: https://yourblog.com/price",
+    "link":  "Namaste! Ye raha mera blog link:https://anuj-portfolio-rho.vercel.app/",
+    "price": "Details yahan dekho:https://anuj-portfolio-rho.vercel.app/",
 }
 PUBLIC_REPLY = "DM check karo, link bhej diya hai!"   # khali "" rakho to public reply nahi jayega
 
 # Koi bhi DM kare to ye auto-reply jaye
-DM_AUTO_REPLY = "Message ke liye shukriya! Hum jaldi reply karenge. Blog: https://yourblog.com"
+DM_AUTO_REPLY = "Message ke liye shukriya! Hum jaldi reply karenge. Blog: https://anuj-portfolio-rho.vercel.app/"
 # ===================================================================
 
 TOKEN_FILE = "token.json"
